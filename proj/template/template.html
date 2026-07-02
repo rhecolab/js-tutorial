@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <link rel="stylesheet" href="template.css">
+    <script src="template.js" defer></script>
+</head>
+
+<body>
+
+    <!-- ── Instructions screen ── -->
+    <div id="instrBox">
+        <p>You'll see a picture on each trial. Click the cuter one. You'll recieve feedback. </p>
+        <button id="startButton">Start</button>
+    </div>
+
+    <!-- ── Experiment box, initialyl hidden -->
+    <div id="exptBox" style="display: none">
+
+        <div id="fix">+</div>
+
+        <!-- Stimulus images, also initiailyl hidden-->
+        <div id="stimPair" style="display: none">
+            <img id="stimLeft"  class="stimImg" src="" width="200" height="200">
+            <img id="stimRight" class="stimImg" src="" width="200" height="200">
+        </div>
+
+        <div id="feedback"></div>
+
+    </div>
+
+    <!-- ── End screen ── -->
+    <div id="doneBox" style="display: none">
+        <p>All done! Thanks for participating.</p>
+    </div>
+
+</body>
+
+</html>
